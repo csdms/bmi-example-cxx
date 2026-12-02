@@ -4,7 +4,7 @@
 # bmi-example-cxx
 
 An example of implementing the
-[C++ bindings](https://github.com/csdms/bmi-cxx)
+[C++ mappings](https://github.com/csdms/bmi-cxx)
 for the CSDMS
 [Basic Model Interface](https://bmi.readthedocs.io) (BMI).
 
@@ -35,7 +35,7 @@ This example can be built on Linux, macOS, and Windows.
 * A C++ compiler
 * CMake
 * pkg-config
-* The C++ BMI bindings. Follow the build and install directions
+* The C++ BMI mappings. Follow the build and install directions
   given in the
   [README](https://github.com/csdms/bmi-cxx/blob/master/README.md)
   in that repository. You can choose to install them from source or
@@ -53,7 +53,7 @@ using the current C++ BMI version, run
     make install
 
 where `<path-to-installation>` is the base directory
-in which the C++ BMI bindings have been installed
+in which the C++ BMI mappings have been installed
 (`/usr/local` is the default).
 When installing into a conda environment,
 use the `$CONDA_PREFIX` environment variable.
@@ -103,7 +103,7 @@ run the following in a [Developer Command Prompt](https://docs.microsoft.com/en-
 	  -DCMAKE_BUILD_TYPE=Release
 
 where `<path-to-installation>` is the base directory
-in which the C++ BMI bindings have been installed.
+in which the C++ BMI mappings have been installed.
 The default is `"C:\Program Files (x86)"`.
 Note that quotes and an absolute path are needed.
 When using a conda environment, use `"%CONDA_PREFIX%\Library"`.
