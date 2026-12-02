@@ -61,13 +61,8 @@ jobs:
     env:
       LIBRARY_PREFIX: $env:CONDA_PREFIX\Library
 
-    defaults:
-      run:
-        shell: pwsh
-
     steps:
       - uses: actions/checkout@v7
-      - uses: ilammy/msvc-dev-cmd@v1
       - uses: mamba-org/setup-micromamba@v3
         with:
           micromamba-version: latest
@@ -82,8 +77,11 @@ jobs:
 
       - name: Configure, build, and install project
         run: |
+          & 'C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\Tools\Launch-VsDevShell.ps1' -Arch amd64
           cmake -B ${{ env.BUILD_DIR }} -LA -G Ninja -DCMAKE_INSTALL_PREFIX="${{ env.LIBRARY_PREFIX }}" -DCMAKE_BUILD_TYPE=Release
           cmake --build ${{ env.BUILD_DIR }} --target install --config Release
 
       - name: Run project tests
-        run: ctest --test-dir ${{ env.BUILD_DIR }} -C Release -VV --output-on-failure -VV
+        run: |
+          & 'C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\Tools\Launch-VsDevShell.ps1' -Arch amd64
+          ctest --test-dir ${{ env.BUILD_DIR }} -C Release -VV --output-on-failure -VV
