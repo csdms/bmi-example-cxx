@@ -13,7 +13,7 @@ for the CSDMS
 
 This is an example of implementing a BMI for a simple model
 that solves the diffusion equation
-on a uniform rectangular plate
+on a uniform rectangular grid
 with Dirichlet boundary conditions.
 The model and its BMI are written in C++.
 Tests of the BMI are provided.
@@ -21,10 +21,10 @@ Tests of the BMI are provided.
 This repository is organized with the following directories:
 
 <dl>
-    <dt>heat</dt>
-	<dd>Holds the model, the BMI for the model, and a sample main program</dd>
-	<dt>testing</dt>
-	<dd>Tests that cover the BMI of the model</dd>
+  <dt>heat</dt>
+    <dd>Holds the model, the BMI for the model, and a sample main program</dd>
+  <dt>testing</dt>
+    <dd>Tests that cover the BMI of the model</dd>
 </dl>
 
 ## Build/Install
@@ -43,7 +43,7 @@ This example can be built on Linux, macOS, and Windows.
 
 ### Linux and macOS
 
-To build and install this example from source with cmake,
+To build and install this example from source with CMake,
 using the current C++ BMI version, run
 
     mkdir _build && cd _build
@@ -91,7 +91,7 @@ An additional prerequisite is needed for Windows:
 
 * Microsoft Visual Studio 2017 or Microsoft Build Tools for Visual Studio 2017
 
-To configure this example from source with cmake
+To configure this example from source with CMake
 using the current C++ BMI version,
 run the following in a [Developer Command Prompt](https://docs.microsoft.com/en-us/dotnet/framework/tools/developer-command-prompt-for-vs)
 
@@ -120,7 +120,7 @@ run unit tests on the sample implementation with
 
 ## Use
 
-Run the heat model through its BMI with the `run_bmiheatcxx` program,
+Run the *heat* model through its BMI with the `run_bmiheatcxx` program,
 which takes a model configuration file
 (see the [testing](./testing) directory for a sample)
 as a required parameter.
