@@ -17,10 +17,6 @@ jobs:
     env:
       LIBRARY_PREFIX: $env:CONDA_PREFIX\Library
 
-    defaults:
-      run:
-        shell: pwsh
-
     steps:
       - uses: actions/checkout@v7
       - uses: mamba-org/setup-micromamba@v3
