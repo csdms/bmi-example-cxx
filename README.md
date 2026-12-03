@@ -45,13 +45,13 @@ This example can be built on Linux, macOS, and Windows.
 
 To build and install this example from source with CMake,
 using the current C++ BMI version, run
-
-    mkdir _build && cd _build
-    export PKG_CONFIG_PATH=<path-to-installation>  # optional: only needed for non-standard install location
-    cmake .. -DCMAKE_INSTALL_PREFIX=<path-to-installation>
-    make
-    make install
-
+```sh
+build_dir=_build
+build_type=release
+dest_dir=<path-to-installation>
+cmake --build $build_dir --config $build_type
+cmake --install $build_dir --config $build_type --prefix $dest_dir
+```
 where `<path-to-installation>` is the base directory
 in which the C++ BMI mappings have been installed
 (`/usr/local` is the default).
@@ -63,27 +63,27 @@ The installation will look like
 
 ```bash
 .
-|-- bin
-|   `-- run_bmiheatcxx
-|-- include
-|   |-- bmi.hxx
-|   |-- heat.hxx
-|   `-- bmi_heat.hxx
-`-- lib
-    |-- libbmiheatcxx.dylib
-    |-- libheatcxx.dylib
-    `-- pkgconfig
-        |-- bmicxx.pc
-        |-- heatcxx.pc
-        `-- bmiheatcxx.pc
+├── bin
+│   └── run_bmiheatcxx
+├── include
+│   ├── bmi.hxx
+│   ├── bmi_heat.hxx
+│   └── heat.hxx
+└── lib
+    ├── libbmiheatcxx.dylib
+    ├── libheatcxx.dylib
+    └── pkgconfig
+        ├── bmicxx.pc
+        ├── bmiheatcxx.pc
+        └── heatcxx.pc
 
 4 directories, 9 files
 ```
 
-From the build directory,
-run unit tests on the sample implementation with
-
-    ctest
+Run unit tests on the sample implementation with
+```sh
+ctest -V --test-dir $build_dir -C $build_type
+```
 
 ### Windows
 
