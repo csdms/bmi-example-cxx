@@ -46,6 +46,7 @@ This example can be built on Linux, macOS, and Windows.
 To build and install this example from source with CMake,
 using the current C++ BMI version, run
 ```sh
+cmake -B _build --fresh
 cmake --build _build --config release
 cmake --install _build --config release --prefix <path-to-installation>
 ```
