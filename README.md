@@ -86,11 +86,11 @@ ctest -V --test-dir _build -C release
 
 An additional prerequisite is needed for Windows:
 
-* Microsoft Visual Studio 2017 or Microsoft Build Tools for Visual Studio 2017
+* Microsoft Visual Studio or Microsoft C++ Build Tools
 
 To configure this example from source with CMake
 using the current C++ BMI version,
-run the following in a [Developer Command Prompt](https://docs.microsoft.com/en-us/dotnet/framework/tools/developer-command-prompt-for-vs)
+run the following in a [Developer Command Prompt or Developer PowerShell](https://learn.microsoft.com/en-us/visualstudio/ide/reference/command-prompt-powershell).
 
     mkdir _build && cd _build
     set "PKG_CONFIG_PATH=<path-to-installation>"  &:: optional: only needed for non-standard install location
