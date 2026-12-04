@@ -116,7 +116,7 @@ which takes a model configuration file
 as a required parameter.
 If `run_bmiheatcxx` is in your path, run it with
 
-    run_bmiheatcxx config.txt
+    run_bmiheatcxx testing/config.txt
 
 Output from the model is written to the file **bmiheatcxx.out**
 in the current directory.
