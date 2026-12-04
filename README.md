@@ -46,11 +46,8 @@ This example can be built on Linux, macOS, and Windows.
 To build and install this example from source with CMake,
 using the current C++ BMI version, run
 ```sh
-build_dir=_build
-build_type=release
-dest_dir=<path-to-installation>
-cmake --build $build_dir --config $build_type
-cmake --install $build_dir --config $build_type --prefix $dest_dir
+cmake --build _build --config release
+cmake --install _build --config release --prefix <path-to-installation>
 ```
 where `<path-to-installation>` is the base directory
 in which the C++ BMI mappings have been installed
@@ -82,7 +79,7 @@ The installation will look like
 
 Run unit tests on the sample implementation with
 ```sh
-ctest -V --test-dir $build_dir -C $build_type
+ctest -V --test-dir _build -C release
 ```
 
 ### Windows
