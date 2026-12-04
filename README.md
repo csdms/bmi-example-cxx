@@ -89,32 +89,24 @@ An additional prerequisite is needed for Windows:
 
 * Microsoft Visual Studio or Microsoft C++ Build Tools
 
-To configure this example from source with CMake
+To configure, build, and install this example from source with CMake
 using the current C++ BMI version,
 run the following in a [Developer Command Prompt or Developer PowerShell](https://learn.microsoft.com/en-us/visualstudio/ide/reference/command-prompt-powershell).
-
-    mkdir _build && cd _build
-    set "PKG_CONFIG_PATH=<path-to-installation>"  &:: optional: only needed for non-standard install location
-    cmake .. ^
-	  -G "NMake Makefiles" ^
-	  -DCMAKE_INSTALL_PREFIX=<path-to-installation> ^
-	  -DCMAKE_BUILD_TYPE=Release
-
+```sh
+cmake -B _build --fresh
+cmake --build _build --config release
+cmake --install _build --config release --prefix <path-to-installation>
+```
 where `<path-to-installation>` is the base directory
 in which the C++ BMI mappings have been installed.
 The default is `"C:\Program Files (x86)"`.
 Note that quotes and an absolute path are needed.
 When using a conda environment, use `"%CONDA_PREFIX%\Library"`.
 
-Then, to build and install:
-
-	cmake --build . --target install --config Release
-
-From the build directory,
-run unit tests on the sample implementation with
-
-    ctest
-
+Run unit tests on the sample implementation with
+```sh
+ctest -V --test-dir _build -C release
+```
 
 ## Use
 
