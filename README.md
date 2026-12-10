@@ -101,7 +101,7 @@ where `<path-to-installation>` is the base directory
 in which the C++ BMI mappings have been installed.
 The default is `"C:\Program Files (x86)"`.
 Note that quotes and an absolute path are needed.
-When using a conda environment, use `"%CONDA_PREFIX%\Library"`.
+When using a conda environment, use `"%CONDA_PREFIX%\Library"` in Command Prompt or `"$env:CONDA_PREFIX\Library"` in PowerShell.
 
 Run unit tests on the sample implementation with
 ```sh
