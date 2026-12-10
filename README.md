@@ -46,7 +46,7 @@ This example can be built on Linux, macOS, and Windows.
 To build and install this example from source with CMake,
 using the current C++ BMI version, run
 ```sh
-cmake -B _build --fresh
+cmake -B _build --fresh  -DCMAKE_INSTALL_PREFIX=<path-to-installation>
 cmake --build _build --config release
 cmake --install _build --config release --prefix <path-to-installation>
 ```
@@ -58,7 +58,6 @@ use the `$CONDA_PREFIX` environment variable.
 
 The installation will look like
 (on macOS, using v2.0 of the BMI specification):
-
 ```bash
 .
 ├── bin
@@ -93,7 +92,7 @@ To configure, build, and install this example from source with CMake
 using the current C++ BMI version,
 run the following in a [Developer Command Prompt or Developer PowerShell](https://learn.microsoft.com/en-us/visualstudio/ide/reference/command-prompt-powershell).
 ```sh
-cmake -B _build --fresh
+cmake -B _build --fresh  -DCMAKE_INSTALL_PREFIX=<path-to-installation>
 cmake --build _build --config release
 cmake --install _build --config release --prefix <path-to-installation>
 ```
