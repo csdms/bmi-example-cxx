@@ -2,7 +2,7 @@
 
 cmake_minimum_required(VERSION 3.16)
 project(bmi-example-cxx
-    VERSION 2.1.2
+    VERSION 2.2.1
     LANGUAGES CXX
 )
 
